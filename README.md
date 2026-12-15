@@ -16,6 +16,8 @@ Daska, Punjab, Pakistan.
 <a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="205"></a>
 </p>
 
+<img src="assets/location.svg" alt="Based in Daska, Punjab, Pakistan. PKT, UTC+5. Open to remote." width="100%">
+
 <img src="assets/h-stack.svg" alt="01 Stack" width="100%">
 
 <p align="center">
