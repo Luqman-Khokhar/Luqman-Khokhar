@@ -10,7 +10,7 @@
 <a href="https://muhammadluqmankhokhar.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="200"></a><a href="mailto:mluqmangn@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="200"></a><a href="https://www.linkedin.com/in/mluqmangn/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="200"></a><a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="200"></a>
 </p>
 
-<img src="assets/location.svg" alt="Based in Daska, Punjab, Pakistan. PKT, UTC+5. Open to remote." width="100%">
+<img src="assets/location.svg" alt="Based in Lahore, Punjab, Pakistan. PKT, UTC+5. Open to remote." width="100%">
 
 <img src="assets/h-stack.svg" alt="01 Stack" width="100%">
 
