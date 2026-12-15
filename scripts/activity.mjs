@@ -30,7 +30,7 @@ src.forEach((w,i) => w.forEach((n,j) => { const l = weeks.length ? level(n) : 0;
 const head = total === null
   ? t(0,34,'SYNCING',34,C.orT,'font-weight="700" letter-spacing="3"')+t(0,60,'first run after merge, then daily',14,C.dk)
   : '<text x="0" y="44" font-family="'+DISP+'" font-size="58" fill="'+C.orT+'">'+total.toLocaleString('en-US')+'</text>'+t(0,68,'CONTRIBUTIONS · LAST YEAR',13,C.dk,'letter-spacing="2" font-weight="700"');
-await writeFile('assets/contrib.svg', shell('<g transform="translate(28 34)">'+head+'<g transform="translate(0 96)">'+grid+'</g></g>'));
-const bars = top.map(([n,c],i) => t(0,i*44+16,n,16,C.dk)+'<rect x="128" y="'+(i*44)+'" width="'+Math.round(c/max*190)+'" height="22" fill="'+[C.or,C.bl,C.ye,C.dk,C.or][i]+'" class="bar" style="animation-delay:'+(i*.1)+'s"/>'+t(136+Math.round(c/max*190),i*44+16,String(c),14,C.dk,'font-weight="700"')).join('');
-await writeFile('assets/langs.svg', shell('<g transform="translate(28 38)">'+t(0,0,'TOP LANGUAGES · BY REPO',13,C.bl,'letter-spacing="2" font-weight="700"')+'<g transform="translate(0 34)">'+bars+'</g></g>', '.bar{transform-box:fill-box;transform-origin:left;animation:g .7s cubic-bezier(.2,1,.3,1) both}@keyframes g{from{transform:scaleX(0)}}'));
+await writeFile('assets/contrib.svg', shell('<g transform="translate(28 30)">'+head+'<g transform="translate(0 84)">'+grid+'</g></g>'));
+const bars = top.map(([n,c],i) => t(0,i*34+16,n,16,C.dk)+'<rect x="128" y="'+(i*34)+'" width="'+Math.round(c/max*190)+'" height="22" fill="'+[C.or,C.bl,C.ye,C.dk,C.or][i]+'" class="bar" style="animation-delay:'+(i*.1)+'s"/>'+t(136+Math.round(c/max*190),i*34+16,String(c),14,C.dk,'font-weight="700"')).join('');
+await writeFile('assets/langs.svg', shell('<g transform="translate(28 38)">'+t(0,0,'TOP LANGUAGES · BY REPO',13,C.bl,'letter-spacing="2" font-weight="700"')+'<g transform="translate(0 30)">'+bars+'</g></g>', '.bar{transform-box:fill-box;transform-origin:left;animation:g .7s cubic-bezier(.2,1,.3,1) both}@keyframes g{from{transform:scaleX(0)}}'));
 console.log('activity written', { total, langs: top });
