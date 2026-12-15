@@ -35,8 +35,6 @@
 <img src="assets/contrib.svg" alt="Contributions in the last year" width="408"><img src="assets/langs.svg" alt="Top languages by repository count" width="408">
 </p>
 
-<!-- Enable after the snake workflow has run once:
 <p align="center"><img src="https://raw.githubusercontent.com/Luqman-Khokhar/Luqman-Khokhar/output/snake.svg" alt="Snake eating my contribution graph" width="100%"></p>
--->
 
 <p align="center">Got a product to ship? <a href="mailto:mluqmangn@gmail.com"><b>Write to me</b></a>.</p>
