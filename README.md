@@ -1,62 +1,41 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Luqman-Khokhar.Luqman-Khokhar" />
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Luqman!;" />
-</h1>
-
-<h3 align="center">A passionate software developer from Pakistan</h3>
-
-<br/>
-
 <div align="center">
- 
- 🔭  **Currently seeking new opportunities" or Available for freelance projects**
 
-💬 Ask me about **React... or anything [here](https://github.com/Luqman-Khokhar/Luqman-Khokhar/issues)**
+<img src="assets/header.svg" alt="Luqman – full-stack developer" width="100%">
 
- </div>
- 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
-<div align="center"> 
-  <a href="mailto:muhammadluqmang@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://linkedin.com/in/muhammad-luqman-khokhar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
 </div>
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=javascript,react,nextjs,bootstrap,mui,tailwind,html,css,vscode,github" />
-</div>
-<br/>
-<hr/>
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />  
-  <br/>
-</div>
-<br/>
+<p align="center">
+I build web and mobile products end to end: <b>MERN</b> on the web, <b>React Native</b> on phones.<br>
+Based in Daska, Punjab, Pakistan.
+</p>
 
-<hr/>
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
+<p align="center">
+<a href="mailto:muhammadluqmang@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/muhammad-luqman-khokhar"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/Luqman-Khokhar?tab=repositories"><b>All repositories</b></a>
+</p>
 
-<div align="center" style="display: flex; flex-direction: row;">
-  <div>
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=Luqman-Khokhar&theme=github-dark-blue&border_radius=6" />
-  </div>
-  <div>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luqman-Khokhar&layout=compact&theme=vision-friendly-dark" />
-    </a>
-  </div>
-</div>
+<img src="assets/h-stack.svg" alt="01 Stack" width="100%">
+<img src="assets/stack.svg" alt="Frontend: React JS, Next.js, TypeScript, Tailwind, MUI. Mobile: React Native, Expo, Kotlin. Backend: Node.js, Express, MongoDB. Tooling: Git, GitHub Actions, Electron, VS Code." width="100%">
 
+<img src="assets/h-selected-work.svg" alt="02 Selected work" width="100%">
+
+<p align="center">
+<a href="https://github.com/Luqman-Khokhar/Shipped-Works"><img src="assets/project-shipped-works.svg" alt="Shipped-Works" width="430"></a><a href="https://github.com/Luqman-Khokhar/Zuno"><img src="assets/project-zuno.svg" alt="Zuno" width="430"></a><br>
+<a href="https://github.com/Luqman-Khokhar/Lucky-Player"><img src="assets/project-lucky-player.svg" alt="Lucky-Player" width="430"></a><a href="https://github.com/Luqman-Khokhar/FoodSpin"><img src="assets/project-foodspin.svg" alt="FoodSpin" width="430"></a><br>
+<a href="https://github.com/Luqman-Khokhar/CRM-Desktop-App"><img src="assets/project-crm-desktop-app.svg" alt="CRM-Desktop-App" width="430"></a><a href="https://github.com/Luqman-Khokhar/3D-Car-Website"><img src="assets/project-3d-car-website.svg" alt="3D-Car-Website" width="430"></a>
+</p>
+
+<img src="assets/h-on-the-press-now.svg" alt="03 On the press now" width="100%">
+
+Most recent pushes: [Frameo](https://github.com/Luqman-Khokhar/Frameo) · [Zuno](https://github.com/Luqman-Khokhar/Zuno) · [Shipped-Works](https://github.com/Luqman-Khokhar/Shipped-Works) · [Focus-Rotator](https://github.com/Luqman-Khokhar/Focus-Rotator)
+
+<img src="assets/h-activity.svg" alt="04 Activity" width="100%">
+<img src="assets/activity.svg" alt="Contribution count and top languages" width="100%">
+<img src="https://raw.githubusercontent.com/Luqman-Khokhar/Luqman-Khokhar/output/snake.svg" alt="Snake eating my contribution graph" width="100%">
+
+<img src="assets/h-say-hello.svg" alt="05 Say hello" width="100%">
+
+<p align="center">
+Got a product to ship? <a href="mailto:muhammadluqmang@gmail.com"><b>Write to me</b></a>.
+</p>
