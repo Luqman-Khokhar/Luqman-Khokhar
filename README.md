@@ -4,9 +4,7 @@
 
 </div>
 
-<p align="center">
-Full-stack developer with 3+ years shipping production web and mobile apps: <b>MERN</b>, <b>Next.js</b>, <b>React Native</b> and <b>Kotlin</b>.
-</p>
+<img src="assets/intro.svg" alt="3+ years. Full-stack developer shipping production web and mobile apps: MERN, Next.js, React Native, Kotlin, Laravel and Rust." width="100%">
 
 <p align="center">
 <a href="https://muhammadluqmankhokhar.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="200"></a><a href="mailto:mluqmangn@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="200"></a><a href="https://www.linkedin.com/in/mluqmangn/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="200"></a><a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="200"></a>
@@ -18,7 +16,7 @@ Full-stack developer with 3+ years shipping production web and mobile apps: <b>M
 
 <p align="center">
 <img src="assets/stack-frontend.svg" alt="Frontend: React JS, Next.js, TypeScript, Tailwind CSS, MUI, HTML and CSS" width="408"><img src="assets/stack-mobile.svg" alt="Mobile: React Native, Expo, Kotlin, Jetpack Compose" width="408"><br>
-<img src="assets/stack-backend.svg" alt="Backend: Node.js, Express, MongoDB, REST APIs" width="408"><img src="assets/stack-tooling.svg" alt="Tooling: Git, GitHub Actions, Electron, VS Code" width="408">
+<img src="assets/stack-backend.svg" alt="Backend: Node.js, Express, MongoDB, REST APIs, Laravel, Rust" width="408"><img src="assets/stack-tooling.svg" alt="Tooling: Git, GitHub Actions, Electron, VS Code" width="408">
 </p>
 
 <img src="assets/h-work.svg" alt="02 Selected work" width="100%">
