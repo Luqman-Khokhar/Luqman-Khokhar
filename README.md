@@ -1,41 +1,51 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Luqman – full-stack developer" width="100%">
+<img src="assets/header.svg" alt="Luqman: full-stack developer" width="100%">
 
 </div>
 
 <p align="center">
-I build web and mobile products end to end: <b>MERN</b> on the web, <b>React Native</b> on phones.<br>
-Based in Daska, Punjab, Pakistan.
+Full-stack developer building web apps with <b>MERN</b> and mobile apps with <b>React Native</b> and <b>Kotlin</b>.<br>
+Daska, Punjab, Pakistan.
 </p>
 
 <p align="center">
-<a href="mailto:muhammadluqmang@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/muhammad-luqman-khokhar"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="https://github.com/Luqman-Khokhar?tab=repositories"><b>All repositories</b></a>
+<a href="mailto:muhammadluqmang@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="210"></a>
+<a href="https://linkedin.com/in/muhammad-luqman-khokhar"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="210"></a>
+<a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="210"></a>
 </p>
 
 <img src="assets/h-stack.svg" alt="01 Stack" width="100%">
-<img src="assets/stack.svg" alt="Frontend: React JS, Next.js, TypeScript, Tailwind, MUI. Mobile: React Native, Expo, Kotlin. Backend: Node.js, Express, MongoDB. Tooling: Git, GitHub Actions, Electron, VS Code." width="100%">
-
-<img src="assets/h-selected-work.svg" alt="02 Selected work" width="100%">
 
 <p align="center">
-<a href="https://github.com/Luqman-Khokhar/Shipped-Works"><img src="assets/project-shipped-works.svg" alt="Shipped-Works" width="430"></a><a href="https://github.com/Luqman-Khokhar/Zuno"><img src="assets/project-zuno.svg" alt="Zuno" width="430"></a><br>
-<a href="https://github.com/Luqman-Khokhar/Lucky-Player"><img src="assets/project-lucky-player.svg" alt="Lucky-Player" width="430"></a><a href="https://github.com/Luqman-Khokhar/FoodSpin"><img src="assets/project-foodspin.svg" alt="FoodSpin" width="430"></a><br>
-<a href="https://github.com/Luqman-Khokhar/CRM-Desktop-App"><img src="assets/project-crm-desktop-app.svg" alt="CRM-Desktop-App" width="430"></a><a href="https://github.com/Luqman-Khokhar/3D-Car-Website"><img src="assets/project-3d-car-website.svg" alt="3D-Car-Website" width="430"></a>
+<img src="assets/stack-frontend.svg" alt="Frontend: React JS, Next.js, TypeScript, Tailwind CSS, MUI, HTML and CSS" width="430"><img src="assets/stack-mobile.svg" alt="Mobile: React Native, Expo, Kotlin, Jetpack Compose" width="430"><br>
+<img src="assets/stack-backend.svg" alt="Backend: Node.js, Express, MongoDB, REST APIs" width="430"><img src="assets/stack-tooling.svg" alt="Tooling: Git, GitHub Actions, Electron, VS Code" width="430">
 </p>
 
-<img src="assets/h-on-the-press-now.svg" alt="03 On the press now" width="100%">
+<img src="assets/h-progress.svg" alt="02 In progress" width="100%">
 
-Most recent pushes: [Frameo](https://github.com/Luqman-Khokhar/Frameo) · [Zuno](https://github.com/Luqman-Khokhar/Zuno) · [Shipped-Works](https://github.com/Luqman-Khokhar/Shipped-Works) · [Focus-Rotator](https://github.com/Luqman-Khokhar/Focus-Rotator)
+<a href="https://github.com/Luqman-Khokhar/Zuno"><img src="assets/zuno.svg" alt="Zuno: native Android app in Kotlin, in development" width="100%"></a>
+
+<img src="assets/h-work.svg" alt="03 Selected work" width="100%">
+
+<p align="center">
+<a href="https://github.com/Luqman-Khokhar/Frameo"><img src="assets/project-frameo.svg" alt="frameo" width="430"></a><img src="assets/project-nexgen.svg" alt="nexgen" width="430"><br>
+<a href="https://github.com/Luqman-Khokhar/Keystride"><img src="assets/project-keystride.svg" alt="keystride" width="430"></a><a href="https://github.com/Luqman-Khokhar/LuckySaver"><img src="assets/project-luckysaver.svg" alt="luckysaver" width="430"></a><br>
+<a href="https://github.com/Luqman-Khokhar/Lucky-Player"><img src="assets/project-lucky-player.svg" alt="lucky-player" width="430"></a><a href="https://github.com/Luqman-Khokhar/Shipped-Works"><img src="assets/project-shipped-works.svg" alt="shipped-works" width="430"></a><br>
+<img src="assets/project-twofast-computer-academy.svg" alt="twofast-computer-academy" width="430"><a href="https://github.com/Luqman-Khokhar/GradeGrid"><img src="assets/project-gradegrid.svg" alt="gradegrid" width="430"></a><br>
+<a href="https://github.com/Luqman-Khokhar/portfolio-resume"><img src="assets/project-portfolio.svg" alt="portfolio" width="430"></a>
+</p>
 
 <img src="assets/h-activity.svg" alt="04 Activity" width="100%">
-<img src="assets/activity.svg" alt="Contribution count and top languages" width="100%">
-<img src="https://raw.githubusercontent.com/Luqman-Khokhar/Luqman-Khokhar/output/snake.svg" alt="Snake eating my contribution graph" width="100%">
-
-<img src="assets/h-say-hello.svg" alt="05 Say hello" width="100%">
 
 <p align="center">
-Got a product to ship? <a href="mailto:muhammadluqmang@gmail.com"><b>Write to me</b></a>.
+<img src="assets/contrib.svg" alt="Contributions in the last year" width="430"><img src="assets/langs.svg" alt="Top languages by repository count" width="430">
 </p>
+
+<!-- Enable after the snake workflow has run once:
+<p align="center"><img src="https://raw.githubusercontent.com/Luqman-Khokhar/Luqman-Khokhar/output/snake.svg" alt="Snake eating my contribution graph" width="100%"></p>
+-->
+
+<img src="assets/h-hello.svg" alt="05 Say hello" width="100%">
+
+<p align="center">Got a product to ship? <a href="mailto:muhammadluqmang@gmail.com"><b>Write to me</b></a>.</p>
