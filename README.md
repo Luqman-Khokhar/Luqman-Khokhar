@@ -5,14 +5,15 @@
 </div>
 
 <p align="center">
-Full-stack developer building web apps with <b>MERN</b> and mobile apps with <b>React Native</b> and <b>Kotlin</b>.<br>
+Full-stack developer with 3+ years shipping production web and mobile apps: <b>MERN</b>, <b>Next.js</b>, <b>React Native</b> and <b>Kotlin</b>.<br>
 Daska, Punjab, Pakistan.
 </p>
 
 <p align="center">
-<a href="mailto:muhammadluqmang@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="210"></a>
-<a href="https://linkedin.com/in/muhammad-luqman-khokhar"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="210"></a>
-<a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="210"></a>
+<a href="https://muhammadluqmankhokhar.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="205"></a>
+<a href="mailto:muhammadluqmang@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="205"></a>
+<a href="https://linkedin.com/in/mluqmangn"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="205"></a>
+<a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="205"></a>
 </p>
 
 <img src="assets/h-stack.svg" alt="01 Stack" width="100%">
@@ -29,11 +30,11 @@ Daska, Punjab, Pakistan.
 <img src="assets/h-work.svg" alt="03 Selected work" width="100%">
 
 <p align="center">
-<a href="https://github.com/Luqman-Khokhar/Frameo"><img src="assets/project-frameo.svg" alt="frameo" width="430"></a><img src="assets/project-nexgen.svg" alt="nexgen" width="430"><br>
+<a href="https://github.com/Luqman-Khokhar/Frameo"><img src="assets/project-frameo.svg" alt="frameo" width="430"></a><a href="https://nexgentracker.com"><img src="assets/project-nexgen.svg" alt="nexgen" width="430"></a><br>
 <a href="https://github.com/Luqman-Khokhar/Keystride"><img src="assets/project-keystride.svg" alt="keystride" width="430"></a><a href="https://github.com/Luqman-Khokhar/LuckySaver"><img src="assets/project-luckysaver.svg" alt="luckysaver" width="430"></a><br>
 <a href="https://github.com/Luqman-Khokhar/Lucky-Player"><img src="assets/project-lucky-player.svg" alt="lucky-player" width="430"></a><a href="https://github.com/Luqman-Khokhar/Shipped-Works"><img src="assets/project-shipped-works.svg" alt="shipped-works" width="430"></a><br>
-<img src="assets/project-twofast-computer-academy.svg" alt="twofast-computer-academy" width="430"><a href="https://github.com/Luqman-Khokhar/GradeGrid"><img src="assets/project-gradegrid.svg" alt="gradegrid" width="430"></a><br>
-<a href="https://github.com/Luqman-Khokhar/portfolio-resume"><img src="assets/project-portfolio.svg" alt="portfolio" width="430"></a>
+<a href="https://tfcacademy.vercel.app"><img src="assets/project-tfc-academy.svg" alt="tfc-academy" width="430"></a><a href="https://github.com/Luqman-Khokhar/GradeGrid"><img src="assets/project-gradegrid.svg" alt="gradegrid" width="430"></a><br>
+<a href="https://muhammadluqmankhokhar.vercel.app"><img src="assets/project-portfolio.svg" alt="portfolio" width="430"></a>
 </p>
 
 <img src="assets/h-activity.svg" alt="04 Activity" width="100%">
