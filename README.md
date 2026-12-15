@@ -11,8 +11,8 @@ Daska, Punjab, Pakistan.
 
 <p align="center">
 <a href="https://muhammadluqmankhokhar.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="205"></a>
-<a href="mailto:muhammadluqmang@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="205"></a>
-<a href="https://linkedin.com/in/mluqmangn"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="205"></a>
+<a href="mailto:mluqmangn@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="205"></a>
+<a href="https://www.linkedin.com/in/mluqmangn/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="205"></a>
 <a href="https://github.com/Luqman-Khokhar?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories" width="205"></a>
 </p>
 
@@ -49,4 +49,4 @@ Daska, Punjab, Pakistan.
 
 <img src="assets/h-hello.svg" alt="05 Say hello" width="100%">
 
-<p align="center">Got a product to ship? <a href="mailto:muhammadluqmang@gmail.com"><b>Write to me</b></a>.</p>
+<p align="center">Got a product to ship? <a href="mailto:mluqmangn@gmail.com"><b>Write to me</b></a>.</p>
